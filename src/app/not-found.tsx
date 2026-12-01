@@ -32,7 +32,10 @@ export default function NotFound() {
 
         <p className="text-gray-500 mt-5 max-w-md mx-auto leading-7">
           Looks like this page wandered off like a curious little pet.
+
           Dont worry, let;s help you find your way back home!
+          Dont worry, lets help you find your way back home!
+
         </p>
 
         {/* Buttons */}
