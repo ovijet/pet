@@ -47,7 +47,6 @@ export default function NotFound() {
             <Home size={20} />
             Back to Home
           </Link>
-
           <button
             onClick={() => window.history.back()}
             className="flex items-center gap-2 border border-gray-300 hover:bg-white text-gray-700 font-semibold px-7 py-3 rounded-xl transition duration-300"
